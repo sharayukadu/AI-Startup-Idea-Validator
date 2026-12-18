@@ -430,7 +430,3 @@ The following variables are used by the project configuration. Actual requiremen
 - Expansion across industries and global markets.
 - SaaS model for startups and entrepreneurs.
 - Enhanced reliability through continuous AI improvements.
-
-## Author
-
-**Sharayu S. Kadu**
